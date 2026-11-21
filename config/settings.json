@@ -1,0 +1,46 @@
+{
+  "application": {
+    "name": "Automated Tool Manager for eSim",
+    "version": "1.0.0",
+    "description": "Automated dependency management tool for eSim (FOSSEE, IIT Bombay)"
+  },
+  "environment": {
+    "default_os": "auto",
+    "preferred_package_manager": "auto"
+  },
+  "timeouts": {
+    "installation_timeout": 300,
+    "update_timeout": 300,
+    "detection_timeout": 10,
+    "query_timeout": 15
+  },
+  "logging": {
+    "level": "INFO",
+    "log_to_file": true,
+    "log_directory": "logs",
+    "log_filename": "tool_manager.log",
+    "max_log_size_mb": 5,
+    "backup_count": 3
+  },
+  "behaviour": {
+    "auto_check_updates": false,
+    "confirm_before_install": true,
+    "confirm_before_update": true,
+    "dry_run_default": false,
+    "show_detailed_errors": true
+  },
+  "tool_paths": {
+    "python": "",
+    "git": "",
+    "ngspice": "",
+    "kicad": "",
+    "verilator": "",
+    "xschem": "",
+    "make": "",
+    "gcc": ""
+  },
+  "backup": {
+    "backup_directory": "config/backups",
+    "max_backups": 5
+  }
+}

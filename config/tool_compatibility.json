@@ -1,0 +1,101 @@
+{
+  "_comment": [
+    "tool_compatibility.json — Compatibility configuration for Automated Tool Manager for eSim.",
+    "",
+    "IMPORTANT: These requirements reflect community-documented minimums and",
+    "best-effort guidance, NOT official eSim project version requirements.",
+    "Where no verified minimum exists the 'min_version' is null and the",
+    "checker will return status UNKNOWN rather than claiming compatibility.",
+    "",
+    "Schema per tool entry:",
+    "  min_version    : lowest version confirmed to work (null = unknown)",
+    "  recommended_version : version recommended for best compatibility",
+    "  notes          : human-readable explanation",
+    "  update_recommended_below : versions below this trigger UPDATE_RECOMMENDED",
+    "  supported_os   : OS families that support this tool"
+  ],
+
+  "schema_version": "1.0",
+
+  "esim_context": {
+    "description": "eSim is an open-source EDA tool developed by FOSSEE, IIT Bombay.",
+    "linux_recommended": true,
+    "linux_recommendation_reason": "eSim is primarily developed and tested on Linux (Ubuntu/Debian). Windows support exists via WSL or native installers but may have limitations.",
+    "reference_url": "https://esim.fossee.in/"
+  },
+
+  "tools": {
+    "python": {
+      "display_name": "Python",
+      "min_version": "3.8.0",
+      "recommended_version": "3.10.0",
+      "update_recommended_below": "3.9.0",
+      "notes": "Python 3.8+ is required by eSim's Python-based components. Python 3.10+ is recommended for best compatibility.",
+      "incompatible_below": "3.0.0",
+      "supported_os": ["ubuntu", "debian", "fedora", "windows"]
+    },
+    "git": {
+      "display_name": "Git",
+      "min_version": "2.17.0",
+      "recommended_version": "2.35.0",
+      "update_recommended_below": "2.25.0",
+      "notes": "Git is required for fetching eSim source and submodules. Version 2.17+ is a widely available baseline.",
+      "incompatible_below": null,
+      "supported_os": ["ubuntu", "debian", "fedora", "windows"]
+    },
+    "ngspice": {
+      "display_name": "Ngspice",
+      "min_version": "31.0",
+      "recommended_version": "36.0",
+      "update_recommended_below": "34.0",
+      "notes": "Ngspice is the core simulation engine for eSim. Version 31+ is required; 36+ is recommended for stability.",
+      "incompatible_below": null,
+      "supported_os": ["ubuntu", "debian", "fedora", "windows"]
+    },
+    "kicad": {
+      "display_name": "KiCad",
+      "min_version": "6.0.0",
+      "recommended_version": "7.0.0",
+      "update_recommended_below": "6.0.0",
+      "notes": "KiCad 6+ is required for the schematic editor integration used by eSim. KiCad 7 is recommended.",
+      "incompatible_below": null,
+      "supported_os": ["ubuntu", "debian", "fedora", "windows"]
+    },
+    "verilator": {
+      "display_name": "Verilator",
+      "min_version": null,
+      "recommended_version": "5.0.0",
+      "update_recommended_below": null,
+      "notes": "Verilator is used for digital simulation in eSim. No specific minimum version is documented; version detection will return UNKNOWN if min_version is null.",
+      "incompatible_below": null,
+      "supported_os": ["ubuntu", "debian", "fedora"]
+    },
+    "xschem": {
+      "display_name": "Xschem",
+      "min_version": null,
+      "recommended_version": "3.0.0",
+      "update_recommended_below": null,
+      "notes": "Xschem is an optional schematic capture tool. No official minimum version documented for eSim compatibility.",
+      "incompatible_below": null,
+      "supported_os": ["ubuntu", "debian", "fedora"]
+    },
+    "make": {
+      "display_name": "Make",
+      "min_version": "3.81",
+      "recommended_version": "4.3",
+      "update_recommended_below": "4.0",
+      "notes": "GNU Make 3.81+ is a standard build system requirement.",
+      "incompatible_below": null,
+      "supported_os": ["ubuntu", "debian", "fedora", "windows"]
+    },
+    "gcc": {
+      "display_name": "GCC",
+      "min_version": "7.0.0",
+      "recommended_version": "11.0.0",
+      "update_recommended_below": "9.0.0",
+      "notes": "GCC 7+ supports C++17 which is required for compiling eSim C++ components.",
+      "incompatible_below": null,
+      "supported_os": ["ubuntu", "debian", "fedora", "windows"]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+
+# Application logs
+logs/*.log
+
+# Generated reports
+reports/*
+
+# Test cache
+.pytest_cache/

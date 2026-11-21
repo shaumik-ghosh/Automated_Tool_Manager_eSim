@@ -1,0 +1,6 @@
+# Automated Tool Manager for eSim
+# No third-party Python packages are currently required.
+# Uses Python standard-library modules.
+#
+# Linux users may need to install tkinter separately:
+# Ubuntu/Debian: sudo apt install python3-tk
